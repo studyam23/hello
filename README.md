@@ -1,4 +1,3 @@
 # hello
-This is a test.
-<br>
+This is a test. <br>
 Author - ME
